@@ -5,8 +5,8 @@ from datetime import datetime, timezone
 from http.server import HTTPServer, BaseHTTPRequestHandler
 import threading
 
-STREAM_KEY = os.environ.get("STREAM_KEY", "")
-RTMP_URL = f"rtmp://https://youtube.com{STREAM_KEY}"
+STREAM_KEY = os.environ.get("STREAM_KEY", "0we5-7jws-t5ur-4h64-9htb")
+RTMP_URL = f"rtmp://https://youtube.com{0we5-7jws-t5ur-4h64-9htb}"
 
 class HealthHandler(BaseHTTPRequestHandler):
     def do_GET(self):
